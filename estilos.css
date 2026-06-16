@@ -1,0 +1,104 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #8a14b8b7;
+    padding-bottom: 50px;
+}
+header {
+    background-color: rgb(240, 209, 240);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+}
+nav {
+    display: flex;
+    gap: 16px;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+nav a:hover {
+    color: #4b0a70;
+}
+.activo {
+    font-weight: bold;
+    border-bottom: 2px solid #4b0a70;
+}
+.banner-bienvenida {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+}
+.banner-bienvenida h1 {
+    font-size: 38px;
+    color: rgb(235, 182, 236);
+    margin-bottom: 10px;
+}
+.banner-bienvenida p {
+    font-size: 16px;
+    color: #111111;
+}
+.contenedor-columnas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+}
+.columna-info {
+    background-color: rgb(235, 182, 236);
+    flex: 1;
+    min-width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+.columna-info h3 {
+    color: #4b0a70;
+    font-size: 18px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid rgb(240, 209, 240);
+    padding-bottom: 6px;
+}
+.columna-info p {
+    color: #222222;
+    font-size: 14.5px;
+    line-height: 1.5;
+    text-align: justify;
+}
+.btn-inicio {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #4b0a70;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+}
+
+.btn-inicio:hover {
+    background-color: #31034d;
+}
+
+@media (max-width: 500px) {
+    header, nav {
+        flex-direction: column;
+    }
+    nav {
+        margin: 13px;
+        align-items: center;
+    }
+    .contenedor-columnas {
+        flex-direction: column;
+    }
+}

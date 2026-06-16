@@ -1,0 +1,106 @@
+header {
+    background-color: rgb(240, 209, 240);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+nav a:hover {
+    color: #4b0a70;
+}
+
+.activo {
+    font-weight: bold;
+    border-bottom: 2px solid #4b0a70;
+}
+
+@media (max-width: 500px) {
+    header, nav {
+        flex-direction: column;
+    }
+    nav {
+        margin: 13px;
+        align-items: center;
+    }
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #8a14b8b7;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px; 
+}
+
+.card {
+    width: 325px;
+    background-color: rgb(235, 182, 236);
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.18);
+    border-radius: 12px;
+    margin-bottom: 30px; 
+}
+
+.card img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 12px auto; 
+    border-radius: 8px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #67038f; 
+}
+
+.card-content p {
+    color: #111111;
+    font-size: 14.5px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.card-content .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4b0a70;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 16px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card-content .btn:hover {
+    background-color: #31034d;
+}
